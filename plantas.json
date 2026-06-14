@@ -3,7 +3,7 @@
     "id": 1,
     "nombre": "Lavanda",
     "clima": "Soleado",
-    "humedad": "Seco",
+    "terreno": "Seco",
     "especie": "Aromática",
     "nombre_imagen": "lavanda.jpg"
   },
@@ -11,7 +11,7 @@
     "id": 2,
     "nombre": "Helecho",
     "clima": "Sombra",
-    "humedad": "Húmedo",
+    "terreno": "Húmedo",
     "especie": "Arbusto",
     "nombre_imagen": "helecho.jpg"
   },
@@ -19,7 +19,7 @@
     "id": 3,
     "nombre": "Crisantemo",
     "clima": "Soleado",
-    "humedad": "Húmedo",
+    "terreno": "Húmedo",
     "especie": "Flor",
     "nombre_imagen": "Crisantemo.jpg"
   },
@@ -27,7 +27,7 @@
     "id": 4,
     "nombre": "Verbena",
     "clima": "Sombra",
-    "humedad": "Seco",
+    "terreno": "Seco",
     "especie": "Flor",
     "nombre_imagen": "Verbena.jpg"
   },
@@ -35,7 +35,7 @@
     "id": 5,
     "nombre": "Azafrán",
     "clima": "Sombra",
-    "humedad": "Seco",
+    "terreno": "Seco",
     "especie": "Flor",
     "nombre_imagen": "azafran.png"
   },
@@ -43,7 +43,7 @@
     "id": 6,
     "nombre": "Rododendro",
     "clima": "Sombra",
-    "humedad": "Húmedo",
+    "terreno": "Húmedo",
     "especie": "Arbusto",
     "nombre_imagen": "rododendro.jpg"
   },
@@ -51,7 +51,7 @@
     "id": 7,
     "nombre": "Bugula",
     "clima": "Sombra",
-    "humedad": "Seco",
+    "terreno": "Seco",
     "especie": "Flor",
     "nombre_imagen": "Bugula.jpg"
   },
@@ -59,7 +59,7 @@
     "id": 8,
     "nombre": "Piracanta",
     "clima": "Sombra",
-    "humedad": "Seco",
+    "terreno": "Seco",
     "especie": "Arbusto",
     "nombre_imagen": "piracanta.jpg"
   },
@@ -67,7 +67,7 @@
     "id": 9,
     "nombre": "Forsitia",
     "clima": "Soleado",
-    "humedad": "Seco",
+    "terreno": "Seco",
     "especie": "Arbusto",
     "nombre_imagen": "forsitia.jpg"
   },
@@ -75,7 +75,7 @@
     "id": 10,
     "nombre": "Rosa Centifolia",
     "clima": "Soleado",
-    "humedad": "Húmedo",
+    "terreno": "Húmedo",
     "especie": "Arbusto",
     "nombre_imagen": "RosaCentifolia.jpg"
   },
@@ -83,7 +83,7 @@
     "id": 11,
     "nombre": "Hiedra",
     "clima": "Sombra",
-    "humedad": "Seco",
+    "terreno": "Seco",
     "especie": "Trepadora",
     "nombre_imagen": "Hiedra.jpg"
   },
@@ -91,7 +91,7 @@
     "id": 12,
     "nombre": "Madreselva",
     "clima": "Semisombra",
-    "humedad": "Seco",
+    "terreno": "Seco",
     "especie": "Trepadora",
     "nombre_imagen": "madreselva.jpg"
   },
@@ -99,7 +99,7 @@
     "id": 13,
     "nombre": "Glicinia",
     "clima": "Soleado",
-    "humedad": "Húmedo",
+    "terreno": "Húmedo",
     "especie": "Trepadora",
     "nombre_imagen": "Glicinia.jpg"
   },
@@ -107,7 +107,7 @@
     "id": 14,
     "nombre": "Lilo",
     "clima": "Semisombra",
-    "humedad": "Húmedo",
+    "terreno": "Húmedo",
     "especie": "Arbusto",
     "nombre_imagen": "Lilo.jpg"
   },
@@ -115,7 +115,7 @@
     "id": 15,
     "nombre": "Magnolia",
     "clima": "Soleado",
-    "humedad": "Húmedo",
+    "terreno": "Húmedo",
     "especie": "Arbusto",
     "nombre_imagen": "Magnolia.jpg"
   },
@@ -123,7 +123,7 @@
     "id": 16,
     "nombre": "Boca de dragón",
     "clima": "Soleado",
-    "humedad": "Húmedo",
+    "terreno": "Húmedo",
     "especie": "Flor",
     "nombre_imagen": "BocaDeDragon.jpg"
   },
@@ -131,7 +131,7 @@
     "id": 17,
     "nombre": "Limonero",
     "clima": "Soleado",
-    "humedad": "Húmedo",
+    "terreno": "Húmedo",
     "especie": "Frutales",
     "nombre_imagen": "limonero.jpeg"
   },
@@ -139,7 +139,7 @@
     "id": 18,
     "nombre": "Naranjo",
     "clima": "Soleado",
-    "humedad": "Húmedo",
+    "terreno": "Húmedo",
     "especie": "Frutales",
     "nombre_imagen": "Naranjo.jpg"
   }

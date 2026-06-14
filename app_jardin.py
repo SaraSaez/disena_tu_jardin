@@ -29,19 +29,20 @@ class JardinApp:
         self.panel_plantas.pack(side="left", fill="y", padx=(0, 10))
 
         # Desplegables dentro de 'self.panel_plantas'
-        tk.Label(self.panel_plantas, text="☀️ Clima:", font=("Arial", 9, "bold")).pack(anchor="w", pady=(5, 0))
+
+        tk.Label(self.panel_plantas, text="Clima:", font=("Arial", 9, "bold")).pack(anchor="w", pady=(5, 0))
+        self.combo_terreno = ttk.Combobox(self.panel_plantas, values=["Todos", "Seco", "Húmedo"], state="readonly")
+        self.combo_terreno.current(0)
+        self.combo_terreno.pack(fill="x", pady=2)
+
+        tk.Label(self.panel_plantas, text="Terreno:", font=("Arial", 9, "bold")).pack(anchor="w", pady=(5, 0))
         self.combo_clima = ttk.Combobox(self.panel_plantas, values=["Todos", "Soleado", "Sombra", "Semisombra"], state="readonly")
         self.combo_clima.current(0)
         self.combo_clima.pack(fill="x", pady=2)
 
-        tk.Label(self.panel_plantas, text="💧 Humedad:", font=("Arial", 9, "bold")).pack(anchor="w", pady=(5, 0))
-        self.combo_humedad = ttk.Combobox(self.panel_plantas, values=["Todos", "Seco", "Húmedo"], state="readonly")
-        self.combo_humedad.current(0)
-        self.combo_humedad.pack(fill="x", pady=2)
-
         # BOTÓN PARA FILTRAR
         self.boton_filtrar = tk.Button(
-            self.panel_plantas, text="🔍 Aplicar Filtro", 
+            self.panel_plantas, text="Filtrar", 
             command=self.filtrar_plantas, bg="#4CAF50", fg="white", font=("Arial", 9, "bold")
         )
         self.boton_filtrar.pack(fill="x", pady=(10, 15))
@@ -49,8 +50,6 @@ class JardinApp:
         # CONTENEDOR PARA LOS BOTONES DE LAS PLANTAS
         self.marco_botones_plantas = tk.Frame(self.panel_plantas)
         self.marco_botones_plantas.pack(fill="both", expand=True)
-
-        # (Eliminamos el panel repetido y el bucle viejo que estaban aquí)
 
         # ZONA DERECHA (Canvas y Botón de Fondo)
         self.zona_derecha = tk.Frame(self.contenedor)
@@ -73,14 +72,14 @@ class JardinApp:
         self.boton_subir = tk.Button(
             self.zona_derecha, text="📸 Seleccionar foto", 
             command=self.subir_imagen_fondo, font=("Arial", 8, "bold"),
-            bg="#4C84AF", fg="white", padx=10, pady=5
+            bg="#42BC5C", fg="white", padx=10, pady=5
         )
         self.boton_subir.pack(pady=5)
         
         #Dibujar todas las plantas por primera vez al arrancar
         self.dibujar_botones_plantas(self.plantas_data)
 
-
+    #Diversos tipos de fotos
     def subir_imagen_fondo(self):
         ruta_imagen = filedialog.askopenfilename(
             title="Selecciona la foto",
@@ -111,8 +110,8 @@ class JardinApp:
 
 
     def dibujar_botones_plantas(self, lista_plantas):
-        """Borra los botones anteriores y dibuja nuevos según la lista filtrada."""
-        # Limpiamos los botones viejos
+        #Borra los botones anteriores y dibuja nuevos según la lista filtrada.
+        # Limpiar los botones viejos
         for widget in self.marco_botones_plantas.winfo_children():
             widget.destroy()
 
@@ -132,15 +131,17 @@ class JardinApp:
     def filtrar_plantas(self):
         #Filtra las plantas comparando el JSON con los desplegables.
         clima_elegido = self.combo_clima.get()
-        humedad_elegida = self.combo_humedad.get()
+        terreno_elegido = self.combo_terreno.get()
 
         plantas_filtradas = []
 
         for planta in self.plantas_data:
+            #Cada coincidencia debe usar su variable correspondiente
             coincide_clima = (clima_elegido == "Todos" or planta["clima"] == clima_elegido)
-            coincide_humedad = (humedad_elegida == "Todos" or planta["humedad"] == humedad_elegida)
+            coincide_terreno = (terreno_elegido == "Todos" or planta["terreno"] == terreno_elegido)
 
-            if coincide_clima and coincide_humedad:
+            #Validar que se cumplan ambas condiciones
+            if coincide_clima and coincide_terreno:
                 plantas_filtradas.append(planta)
 
         #Actualizar la pantalla con el resultado
